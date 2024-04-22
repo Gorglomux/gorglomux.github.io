@@ -22,4 +22,5 @@ and decided to expand on the chess genre, to try and capture the feeling of solv
 The game is playable on a browser [on itch.io](https://gorglomux.itch.io/megachess).
 
 Made in 14 days for the Acerola Game Jam.
+Winner of the Community Award and reached 9th place out of 1000 entries !
 The game has gained traction from inside and outside the jam, and I will continue the development of the game, and aim to release a full version in the future.
