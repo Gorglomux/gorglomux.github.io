@@ -15,7 +15,7 @@ Player collect weapons and take key areas on the different maps to gain major ad
 I worked on designing new levels for 3 different VR venues in France. 
 
 ![Paris](./Map%20virtual%201.png)
-The first map is a big spaceship-like platform designed for a bigger venue. Most of the action is at the center of the arena, with weapin caches located at the edge of the map. 
+The first map is a big spaceship-like platform designed for a bigger venue. Most of the action is at the center of the arena, with weapon caches located at the edge of the map. 
     
 
 ![Lyon](./Map%20virtual%202.png)
