@@ -181,8 +181,7 @@
 //TODO - Fix this sidebar to feature prominent content
 			$(
 			`
-						<div class="inner">
-
+				
 
 							<!-- Menu -->
 								<nav id="menu">
@@ -191,18 +190,24 @@
 									</header>
 									<ul>
 										<li><a href="index.html">Home</a></li>
-										<li><a href="generic-base.html">TEMP Generic</a></li>
-										<li><a href="elements.html">TEMP Elements</a></li>
-										<li><a href="index.html">About</a></li>
 
 										<li>
 											<span class="opener">Professional Work</span>
 											<ul>
-												<li><a href="#">Gameloft</a></li>
-												<li><a href="#">Varonia Systems</a></li>
+												<li><a href="_gameloft.html">Gameloft</a></li>
+												<li><a href="_varonia.html">Varonia Systems</a></li>
 											</ul>
 										</li>
-										<li><a href="index.html">Personal Projects</a></li>
+										<li>
+											<span class="opener">Personal Projects</span>
+											<ul>
+												<li><a href="_ASV.html">ASV</a></li>
+												<li><a href="_MEGACHESS.html">MEGACHESS</a></li>
+												<li><a href="_WeirdBird.html">Weird Bird</a></li>
+												<li><a href="_altctrl.html">Alt Controllers</a></li>
+												<li><a href="_jams.html">Jam Games</a></li>
+											</ul>
+										</li>
 										<li><a href="index.html">Knitting</a></li>
 
 									</ul>
@@ -211,25 +216,22 @@
 							<!-- Section -->
 								<section>
 									<header class="major">
-										<h2>Ante interdum</h2>
+										<h2>Quick Jump</h2>
 									</header>
 									<div class="mini-posts">
 										<article>
-											<a href="#" class="image"><img src="images/pic07.jpg" alt="" /></a>
-											<p>Aenean ornare velit lacus, ac varius enim lorem ullamcorper dolore aliquam.</p>
+											<a href="_ASV.html" class="image"><img src="images/ASV_mid_long.png" alt="" /></a>
+											<p>ASV - Scamming Simulator with 60 different NPCs</p>
 										</article>
 										<article>
-											<a href="#" class="image"><img src="images/pic08.jpg" alt="" /></a>
-											<p>Aenean ornare velit lacus, ac varius enim lorem ullamcorper dolore aliquam.</p>
+											<a href="_MEGACHESS.html" class="image"><img src="images/Megachess_static.png" alt="" /></a>
+											<p>MEGACHESS - Tactical Chess Roguelite with a deep exploration system</p>
 										</article>
 										<article>
-											<a href="#" class="image"><img src="images/pic09.jpg" alt="" /></a>
-											<p>Aenean ornare velit lacus, ac varius enim lorem ullamcorper dolore aliquam.</p>
+											<a href="_varonia.html" class="image"><img src="images/Varonia-LGR.png" alt="" /></a>
+											<p>Varonia Systems - Professional VR Design and Development</p>
 										</article>
 									</div>
-									<ul class="actions">
-										<li><a href="#" class="button">More</a></li>
-									</ul>
 								</section>
 
 							<!-- Section -->
@@ -237,12 +239,9 @@
 									<header class="major">
 										<h2>Get in touch</h2>
 									</header>
-									<p>Sed varius enim lorem ullamcorper dolore aliquam aenean ornare velit lacus, ac varius enim lorem ullamcorper dolore. Proin sed aliquam facilisis ante interdum. Sed nulla amet lorem feugiat tempus aliquam.</p>
+									<p>I'm looking for a 6 month Game Design Internship, starting March 2026.<br/>However, feel free to reach out to me for anything game (or knitting) related! </p>
 									<ul class="contact">
-										<li class="icon solid fa-envelope"><a href="#">information@untitled.tld</a></li>
-										<li class="icon solid fa-phone">(000) 000-0000</li>
-										<li class="icon solid fa-home">1234 Somewhere Road #8254<br />
-										Nashville, TN 00000-0000</li>
+										<li class="icon solid fa-envelope"><a href="#">armand.alleaume@gmail.com</a></li>
 									</ul>
 								</section>
 
@@ -251,10 +250,9 @@
 									<p class="copyright">Based on Editorial by <a href="https://html5up.net">HTML5 UP</a>.</p>
 								</footer>
 
-						</div>
 			`
 
-			).appendTo($sidebar);
+			).appendTo($sidebar_inner);
 		// Scroll lock.
 		// Note: If you do anything to change the height of the sidebar's content, be sure to
 		// trigger 'resize.sidebar-lock' on $window so stuff doesn't get out of sync.
