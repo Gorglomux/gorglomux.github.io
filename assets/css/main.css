@@ -1654,6 +1654,9 @@ input[type=radio] + label:before {
 .icon.brands:before {
   font-family: "Font Awesome 5 Brands";
 }
+.icon.generic {
+  font-family: "Font Awesome 5 Free Regular";
+}
 
 /* Image */
 .image {
@@ -1709,6 +1712,26 @@ input[type=radio] + label:before {
 .image.fit img {
   width: 100%;
 }
+.image.fit-smaller {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 2em;
+  width: 70%;
+}
+.image.fit-smaller img {
+  width: 70%;
+}
+.image.fit-small {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 2em;
+  width: 85%;
+}
+.image.fit-small img {
+  width: 85%;
+}
 .image.main {
   display: block;
   margin: 0 0 3em 0;
@@ -1722,6 +1745,15 @@ input[type=radio] + label:before {
   margin-left: auto;
   margin-right: auto;
   margin-bottom: 2em;
+  text-align: center;
+}
+.image.center-small {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 2em;
+  text-align: center;
+  max-width: 35%;
 }
 
 a.image {

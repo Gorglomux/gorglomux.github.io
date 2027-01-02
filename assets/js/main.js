@@ -74,11 +74,9 @@
 		$(
 			`
 			<ul class="icons">
-				<li><a href="#" class="icon brands fa-twitter"><span class="label">Twitter</span></a></li>
-				<li><a href="#" class="icon brands fa-facebook-f"><span class="label">Facebook</span></a></li>
-				<li><a href="#" class="icon brands fa-snapchat-ghost"><span class="label">Snapchat</span></a></li>
-				<li><a href="#" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
-				<li><a href="#" class="icon brands fa-medium-m"><span class="label">Medium</span></a></li>
+				<li><a href="https://www.linkedin.com/in/armand-alléaume-b118a4113" class="icon brands fa-linkedin"><span class="label">Linkedin</span></a></li>
+				<li><a href="https://gorglomux.itch.io/" class="icon brands fa-itch-io"><span class="label">Itch</span></a></li>
+				<li><a href="https://discordapp.com/users/165016642269609984" class="icon brands fa-discord"><span class="label">Discord</span></a></li>
 			</ul>`
 		)
 		.appendTo($header);
@@ -199,7 +197,7 @@
 											</ul>
 										</li>
 										<li>
-											<span class="opener">Personal Projects</span>
+											<span class="opener">Projects</span>
 											<ul>
 												<li><a href="_ASV.html">ASV</a></li>
 												<li><a href="_MEGACHESS.html">MEGACHESS</a></li>
@@ -208,7 +206,7 @@
 												<li><a href="_jams.html">Jam Games</a></li>
 											</ul>
 										</li>
-										<li><a href="index.html">Knitting</a></li>
+										<li><a href="_knitting.html">Knitting</a></li>
 
 									</ul>
 								</nav>
